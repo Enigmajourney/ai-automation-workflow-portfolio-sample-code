@@ -1,0 +1,10 @@
+{
+  "overall_score": 7,
+  "opening_quality": "medium",
+  "discovery_quality": "medium",
+  "objection_handling": "medium",
+  "closing_quality": "good",
+  "strengths": ["Understood customer support concern", "Confirmed follow-up action"],
+  "gaps": ["Could ask more discovery questions", "Pricing explanation was generic"],
+  "training_recommendations": ["Improve discovery depth", "Prepare clearer pricing-value explanation"]
+}

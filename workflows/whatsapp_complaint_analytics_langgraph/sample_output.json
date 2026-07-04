@@ -1,0 +1,18 @@
+[
+  {
+    "message_id": "MSG001",
+    "issue_category": "lift",
+    "sentiment": "negative",
+    "urgency": "high",
+    "evidence": "Lift has not worked since morning, elderly people are stuck using stairs",
+    "manual_review_required": false
+  },
+  {
+    "message_id": "MSG003",
+    "issue_category": "no_complaint",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "evidence": "Can someone confirm the maintenance due date?",
+    "manual_review_required": false
+  }
+]

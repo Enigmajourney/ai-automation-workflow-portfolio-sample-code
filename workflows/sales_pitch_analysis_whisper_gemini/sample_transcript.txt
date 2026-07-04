@@ -1,0 +1,7 @@
+Sales Rep: Good afternoon, I am calling from the community management team. I wanted to understand if your society is facing issues with visitor management or payment collection.
+Customer: We already have a basic system, but residents complain that support is slow.
+Sales Rep: I understand. Our platform helps with visitor entry, maintenance payment tracking, complaint workflows, and communication with residents.
+Customer: What about pricing? We do not want a very expensive system.
+Sales Rep: Pricing depends on the society size and selected features. We can schedule a demo and customize the package.
+Customer: Send me details on WhatsApp.
+Sales Rep: Sure, I will send the details and follow up tomorrow.

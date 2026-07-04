@@ -1,0 +1,23 @@
+[
+  {
+    "submission_id": "POE001",
+    "status": "valid",
+    "confidence": "high",
+    "manual_review_required": false,
+    "reason": "Payment mapped and OCR fields matched expected brand/date/campaign."
+  },
+  {
+    "submission_id": "POE002",
+    "status": "skipped_duplicate",
+    "confidence": "high",
+    "manual_review_required": false,
+    "reason": "Same proof image URL already processed."
+  },
+  {
+    "submission_id": "POE003",
+    "status": "manual_review",
+    "confidence": "medium",
+    "manual_review_required": true,
+    "reason": "OCR brand partially matched but evidence is not strong."
+  }
+]

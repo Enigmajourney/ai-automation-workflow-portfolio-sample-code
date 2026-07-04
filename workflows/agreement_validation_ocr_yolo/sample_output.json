@@ -1,0 +1,16 @@
+[
+  {
+    "agreement_id": "AGR001",
+    "status": "valid",
+    "confidence": "high",
+    "manual_review_required": false,
+    "reason": "OCR fields and required visual markers matched."
+  },
+  {
+    "agreement_id": "AGR002",
+    "status": "manual_review",
+    "confidence": "medium",
+    "manual_review_required": true,
+    "reason": "Signature detection confidence is low and stamp is missing."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "agreement_id": "AGR001",
+    "status": "valid",
+    "confidence": "high",
+    "manual_review_required": false,
+    "checks": {
+      "party_ok": true,
+      "company_ok": true,
+      "date_ok": true,
+      "markers": {
+        "company_logo": true,
+        "signature": true,
+        "stamp": true
+      }
+    },
+    "evidence": {
+      "ocr_text": "Agreement between ABC Realty and NoBrokerHood dated 2026-06-01. Signed and stamped.",
+      "yolo_detections": [
+        {
+          "label": "company_logo",
+          "confidence": 0.94
+        },
+        {
+          "label": "signature",
+          "confidence": 0.89
+        },
+        {
+          "label": "stamp",
+          "confidence": 0.87
+        }
+      ]
+    },
+    "reason": "OCR fields and required YOLO visual markers matched expected values."
+  },
+  {
+    "agreement_id": "AGR002",
+    "status": "manual_review",
+    "confidence": "medium",
+    "manual_review_required": true,
+    "checks": {
+      "party_ok": true,
+      "company_ok": true,
+      "date_ok": true,
+      "markers": {
+        "company_logo": true,
+        "signature": false,
+        "stamp": false
+      }
+    },
+    "evidence": {
+      "ocr_text": "Agreement between XYZ Builders and NoBrokerHood dated 2026-06-02. Signature visible.",
+      "yolo_detections": [
+        {
+          "label": "company_logo",
+          "confidence": 0.91
+        },
+        {
+          "label": "signature",
+          "confidence": 0.42
+        }
+      ]
+    },
+    "reason": "Agreement needs review. Missing/low-confidence markers: ['signature', 'stamp']."
+  },
+  {
+    "agreement_id": "AGR003",
+    "status": "manual_review",
+    "confidence": "low",
+    "manual_review_required": true,
+    "checks": {
+      "party_ok": true,
+      "company_ok": false,
+      "date_ok": true,
+      "markers": {
+        "company_logo": false,
+        "signature": true,
+        "stamp": false
+      }
+    },
+    "evidence": {
+      "ocr_text": "Agreement with Prime Estates dated 2026-06-03. Company name not clear.",
+      "yolo_detections": [
+        {
+          "label": "signature",
+          "confidence": 0.77
+        }
+      ]
+    },
+    "reason": "Agreement needs review. Missing/low-confidence markers: ['company_logo', 'stamp']."
+  }
+]

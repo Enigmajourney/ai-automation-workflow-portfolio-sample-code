@@ -1,0 +1,5 @@
+submission_id,campaign_code,society_id,expected_brand,expected_date,proof_image_url,payment_status
+POE001,CP1001,SOC101,Acme Paints,2026-06-01,https://dummy.local/proof_001.jpg,paid
+POE002,CP1001,SOC101,Acme Paints,2026-06-01,https://dummy.local/proof_001.jpg,paid
+POE003,CP2002,SOC202,Fresh Mart,2026-06-03,https://dummy.local/proof_003.jpg,paid
+POE004,CP3003,SOC303,Health Plus,2026-06-05,https://dummy.local/proof_004.jpg,unmapped

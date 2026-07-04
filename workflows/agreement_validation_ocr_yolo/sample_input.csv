@@ -1,0 +1,4 @@
+agreement_id,document_url,expected_party,expected_company,expected_date
+AGR001,https://dummy.local/agreement_001.jpg,ABC Realty,NoBrokerHood,2026-06-01
+AGR002,https://dummy.local/agreement_002.jpg,XYZ Builders,NoBrokerHood,2026-06-02
+AGR003,https://dummy.local/agreement_003.jpg,Prime Estates,NoBrokerHood,2026-06-03

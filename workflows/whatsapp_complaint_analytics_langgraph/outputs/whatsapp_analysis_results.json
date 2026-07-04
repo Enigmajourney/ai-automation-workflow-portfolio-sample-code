@@ -1,0 +1,54 @@
+[
+  {
+    "message_id": "MSG001",
+    "society_id": "SOC101",
+    "message_text": "Lift has not worked since morning, elderly people are stuck using stairs",
+    "cleaned_text": "lift has not worked since morning, elderly people are stuck using stairs",
+    "issue_category": "lift",
+    "sentiment": "negative",
+    "urgency": "high",
+    "evidence": "Lift has not worked since morning, elderly people are stuck using stairs",
+    "evidence_strength": "strong",
+    "manual_review_required": false,
+    "reason": "Negative sentiment is supported by strong message evidence."
+  },
+  {
+    "message_id": "MSG002",
+    "society_id": "SOC101",
+    "message_text": "Technician has been informed and ETA is 30 minutes",
+    "cleaned_text": "technician has been informed and eta is 30 minutes",
+    "issue_category": "other",
+    "sentiment": "unclear",
+    "urgency": "low",
+    "evidence": "Technician has been informed and ETA is 30 minutes",
+    "evidence_strength": "medium",
+    "manual_review_required": false,
+    "reason": "No sensitive negative classification requiring revalidation."
+  },
+  {
+    "message_id": "MSG003",
+    "society_id": "SOC202",
+    "message_text": "Can someone confirm the maintenance due date?",
+    "cleaned_text": "can someone confirm the maintenance due date?",
+    "issue_category": "maintenance_query",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "evidence": "Can someone confirm the maintenance due date?",
+    "evidence_strength": "medium",
+    "manual_review_required": false,
+    "reason": "No sensitive negative classification requiring revalidation."
+  },
+  {
+    "message_id": "MSG004",
+    "society_id": "SOC303",
+    "message_text": "Security guard is not available at gate again, this is happening every night",
+    "cleaned_text": "security guard is not available at gate again, this is happening every night",
+    "issue_category": "security",
+    "sentiment": "negative",
+    "urgency": "high",
+    "evidence": "Security guard is not available at gate again, this is happening every night",
+    "evidence_strength": "strong",
+    "manual_review_required": false,
+    "reason": "Negative sentiment is supported by strong message evidence."
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "overall_score": 10,
+  "opening_quality": "medium",
+  "discovery_quality": "medium",
+  "objection_handling": "medium",
+  "closing_quality": "good",
+  "strengths": [
+    "Opened with a business problem and asked a discovery question",
+    "Acknowledged customer support concern",
+    "Closed with a clear follow-up action"
+  ],
+  "gaps": [
+    "Pricing explanation was generic and could be tied better to value"
+  ],
+  "training_recommendations": [
+    "Explain pricing with value, ROI, and package options"
+  ],
+  "evidence_summary": "Evaluation is based only on the provided dummy transcript.",
+  "manual_review_required": false
+}

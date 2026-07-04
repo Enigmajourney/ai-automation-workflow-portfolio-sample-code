@@ -1,0 +1,5 @@
+message_id,society_id,sender_type,message_text,sent_time
+MSG001,SOC101,resident,"Lift has not worked since morning, elderly people are stuck using stairs",2026-06-01 09:15
+MSG002,SOC101,management,"Technician has been informed and ETA is 30 minutes",2026-06-01 09:25
+MSG003,SOC202,resident,"Can someone confirm the maintenance due date?",2026-06-02 10:00
+MSG004,SOC303,resident,"Security guard is not available at gate again, this is happening every night",2026-06-02 22:10

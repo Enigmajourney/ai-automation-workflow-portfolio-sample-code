@@ -1,0 +1,14 @@
+{
+  "AGR001": [
+    {"label": "company_logo", "confidence": 0.94},
+    {"label": "signature", "confidence": 0.89},
+    {"label": "stamp", "confidence": 0.87}
+  ],
+  "AGR002": [
+    {"label": "company_logo", "confidence": 0.91},
+    {"label": "signature", "confidence": 0.42}
+  ],
+  "AGR003": [
+    {"label": "signature", "confidence": 0.77}
+  ]
+}

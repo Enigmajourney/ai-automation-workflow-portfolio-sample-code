@@ -1,0 +1,48 @@
+[
+  {
+    "submission_id": "POE001",
+    "campaign_code": "CP1001",
+    "society_id": "SOC101",
+    "status": "valid",
+    "confidence": "high",
+    "manual_review_required": false,
+    "checks": {
+      "brand_ok": true,
+      "date_ok": true,
+      "campaign_ok": true,
+      "location_present": true
+    },
+    "evidence": "Acme Paints campaign CP1001 executed on 2026-06-01 near lat 12.97 long 77.59",
+    "reason": "Payment mapped and OCR fields matched expected brand/date/campaign/location evidence."
+  },
+  {
+    "submission_id": "POE002",
+    "status": "skipped_duplicate",
+    "confidence": "high",
+    "manual_review_required": false,
+    "reason": "Same proof image URL already processed."
+  },
+  {
+    "submission_id": "POE003",
+    "campaign_code": "CP2002",
+    "society_id": "SOC202",
+    "status": "manual_review",
+    "confidence": "medium",
+    "manual_review_required": true,
+    "checks": {
+      "brand_ok": false,
+      "date_ok": true,
+      "campaign_ok": true,
+      "location_present": true
+    },
+    "evidence": "Fresh Mrt campaign CP2002 done on 2026-06-03 location captured",
+    "reason": "One or more required OCR validation checks failed or evidence is not strong."
+  },
+  {
+    "submission_id": "POE004",
+    "status": "skipped_unmapped_payment",
+    "confidence": "high",
+    "manual_review_required": false,
+    "reason": "Payment status is not mapped/paid, so OCR processing is skipped."
+  }
+]
